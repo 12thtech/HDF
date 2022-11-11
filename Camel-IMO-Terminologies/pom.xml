@@ -1,13 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <artifactId>third-party</artifactId>
+
+    <groupId>io.connectedhealth_idaas</groupId>
+    <artifactId>camel-imo-terminologies</artifactId>
+    <version>3.9.7-SNAPSHOT</version>
+    <name>Camel IMO Terminologies</name>
+    <packaging>pom</packaging>
+    <!--
     <parent>
         <groupId>io.connectedhealth_idaas</groupId>
         <artifactId>idaas-connect</artifactId>
         <version>3.9.7-SNAPSHOT</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
+    -->
+    <properties>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+        <maven.compiler.source>11</maven.compiler.source>
+        <maven.compiler.target>11</maven.compiler.target>
+        <fuse.bom.version>7.10.0.fuse-sb2-7_10_2-00011-redhat-00002</fuse.bom.version>
+    </properties>
 
     <dependencies>
         <dependency>
@@ -95,6 +109,7 @@
         <dependency>
             <groupId>io.connectedhealth-idaas</groupId>
             <artifactId>idaas-eventbuilder</artifactId>
+            <version>2.3.0</version>
         </dependency>
         <dependency>
             <groupId>ch.qos.logback.contrib</groupId>
@@ -133,3 +148,4 @@
         </plugins>
     </build>
 </project>
+
